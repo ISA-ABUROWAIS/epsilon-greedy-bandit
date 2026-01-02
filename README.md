@@ -19,4 +19,5 @@ as its performance approaches the optimal probability of success.
 The figure below shows the cumulative average reward over time for different values
 of the exploration parameter ε.
 
-![Cumulative Average Reward for different epsilon values](epsilon_comparison.png)
+![Cumulative Average Reward for different epsilon values](Effect_of_Exploration_Rate.png)
+
